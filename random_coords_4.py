@@ -37,7 +37,7 @@ regions = {
 
 for i in range(number_of_points):
     region = random.choices(list(regions), weights=regions.values(), k=1)[0]
-    gdf = gpd.read_file(f'/Users/rejamieson/Desktop/Desktop - RE’s MacBook Pro/CompBio/All ACA/unions/{region}_union.gpkg')
+    gdf = gpd.read_file(f'/{region}_union.gpkg')
     # Random feature
     point = gdf.sample_points(size=1).geometry.iloc[0]
     lon = round(point.x, 4)
